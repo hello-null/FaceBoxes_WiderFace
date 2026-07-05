@@ -211,7 +211,7 @@ def run_train(cfg: Config) -> None:
 
         for images, bboxes, params in tqdm(loader_train, desc=f"[{epoch}/{cfg.total_epoch}]"):
 
-            # print(images.shape) # torch.Size([4, 3, 384, 384])
+            # print(images.shape) # torch.Size([4, 3, 1024, 1024])
             # print(bboxes) # [tensor[N,4], tensor[M,4], tensor[K,4], tensor[L,4]]
             # print(params) # [{'orig_h': 1536, 'orig_w': 2048}, ... {} ]
             # exit()
